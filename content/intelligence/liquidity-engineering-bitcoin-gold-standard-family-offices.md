@@ -62,7 +62,7 @@ Custodial frameworks. Jurisdictional structuring.
 
 6. Deploy.
 
-Adjust. Re-collateralize. Expand. Machine gun syntax: Move fast. Cut noise. Build hard. Protect core. Scale up. The yield profile becomes asymmetric. Families keep ownership. Keep governance. Keep upside. They unlock liquidity without surrendering their strategic positions. Bitcoin as gold standard means Bitcoin is collateral. Not an asset to be liquidated but an asset to be respected. A family reserve.
+Adjust. Re-collateralize. Expand. Move fast. Cut noise. Build hard. Protect core. Scale up. The yield profile becomes asymmetric. Families keep ownership. Keep governance. Keep upside. They unlock liquidity without surrendering their strategic positions. Bitcoin as gold standard means Bitcoin is collateral. Not an asset to be liquidated but an asset to be respected. A family reserve.
 
 A generational claim.
 
@@ -104,7 +104,7 @@ Fund-III Fund-III becomes the execution engine. It absorbs liquidity. It convert
 
 - Bitcoin → Capital Structuring → Fund-III commitments
 - Energy assets → Private credit → Add-ons
-- EU targets → Structured acquisition facilities → Expansion arbitrage Machine gun syntax: Build scale.
+- EU targets → Structured acquisition facilities → Expansion arbitrage Build scale.
 
 Crush inefficiency. Acquire strategically. Optimize relentlessly. Exit only when ready. Fund-III becomes the vehicle that compounds all reserve-driven decisions.
 

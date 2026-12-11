@@ -49,7 +49,7 @@ If not, discard it. If yes, integrate it at the asset-level, not the fund-level.
 
 The structure does not replace the traditional capital stack. It augments it. It tightens spreads. It accelerates refinancing. It unlocks interim liquidity without sacrificing long-term appreciation. Asset-Based Lending becomes the hinge. Monetization Architecture sits there. Near-instant refinancing. On-chain asset registries that grant lenders real-time exposure tracking. Lower risk premiums because visibility reduces uncertainty. The building remains the same.
 
-The economics shift. Machine gun thoughts. Hard lines.
+The economics shift. Hard lines.
 
 Fast cuts. Real estate is slow. Tokens make transfers fast. But liquidity requires buyers. Institutional buyers require compliance. Compliance requires legal wrappers. Legal wrappers require enforceability. Enforceability requires jurisdiction. Jurisdiction defines the liquidity ceiling. Always. Tokenization does not eliminate jurisdiction. It exposes the advantage of selecting the right one.
 
@@ -87,7 +87,6 @@ Energy acquisition mandates between $50M-$250M (energy mandates) become easier t
 
 It is a liquidity modality. An institutional instrument. A structural upgrade to real asset finance. The mechanic that matters most is not the token. It is the timestamp. When rights transfer. When claims settle. When capital clears. Faster timestamps equal higher IRR potential. Fund-III demands timestamp discipline. Tokenized structures deliver it.
 
-Machine gun sequence.
 Short lines. Hard frames. Value moves. Jurisdiction binds. Structure wins.
 
 Tokens enable. Liquidity emerges. Not theory. Mechanics.

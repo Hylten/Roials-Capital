@@ -50,7 +50,7 @@ It is not a technology function. It is not a treasury function. It is a principa
 
 1. Jurisdictional placement 2.
 
-Enforcement optionality 3. Liquidity mobility Asset hardening succeeds when assets become unbreakable by local volatility. Hard. Simple. Precise. Machine gun sentence: Protect core first. Harden edges second. Collapse leakage third. That is the cycle.
+Enforcement optionality 3. Liquidity mobility Asset hardening succeeds when assets become unbreakable by local volatility. Hard. Simple. Precise. Protect core first. Harden edges second. Collapse leakage third. That is the cycle.
 
 Fund‑III requires a hardening arc built across four jurisdictions: Nordics, Luxembourg, GCC, and selectively U.S. mid-continent for energy.
 

@@ -39,7 +39,7 @@ is stability through scale.
 
 3. Long-term real asset hardening in inflation-positive regimes Money moves because sovereignty demands insulation.
 
-Sovereign allocators must protect national balance sheets from supranational shocks. They cannot rely on sentiment-driven global liquidity. They cannot subordinate national interests to market cycles. Fund-III managers who internalize this logic build structures that sovereign LPs can trust. Not through marketing language. Through mechanical rigor. Through precise allocation mechanics. Through predictable return geometry. Machine gun clarity. Structure wins. Emotion loses. Always.
+Sovereign allocators must protect national balance sheets from supranational shocks. They cannot rely on sentiment-driven global liquidity. They cannot subordinate national interests to market cycles. Fund-III managers who internalize this logic build structures that sovereign LPs can trust. Not through marketing language. Through mechanical rigor. Through precise allocation mechanics. Through predictable return geometry. Structure wins. Emotion loses. Always.
 
 SECTION 2: Sovereign Capital and Fund-III Dynamics Fund-III is the inflection point. It is no longer a proof-of-concept vehicle.
 

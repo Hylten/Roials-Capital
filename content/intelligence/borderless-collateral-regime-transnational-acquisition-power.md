@@ -35,7 +35,6 @@ When an acquisition in the EU is paired with a U.S.-based cash-flow engine, the 
 
 The composite portfolio becomes geopolitically hedged and institutionally desirable. Capital allocators understand this intuitively. But they lack a unified architecture. Fragmented advisors. Region-specific lenders. Non-transferable underwriting assumptions. The result is capital trapped inside local rules. Fund-III solves the trap through transnational collateral engineering. Not theory. Execution.
 
-Machine gun syntax.
 Facts only. Collateral moves. Capital follows. Acquisitions compound. Jurisdiction bends.
 
 Value scales. Institutional LPs operate with mandate clarity. They require visibility into throughput: how fast capital cycles, how hard assets can be collateralized, how secure the downside becomes under multi-jurisdictional structure. The borderless collateral regime strengthens all three metrics. Buyouts become de-risked. Add-on pathways accelerate. Rollups stabilize. Exit optionality increases. Because the collateral is not local. It is omni-jurisdictional. This is the thesis-mile. Yet the mechanics matter more. Collateral mobility is driven by enforceability layers. Each layer enhances or hinders its capacity to serve as acquisition-grade leverage. The strongest structures apply a stacked enforcement logic:

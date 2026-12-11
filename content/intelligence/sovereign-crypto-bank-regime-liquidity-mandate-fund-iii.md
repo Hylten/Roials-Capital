@@ -114,7 +114,7 @@ Control of liquidity. Control of capital formation. Control of acquisition seque
 
 ## The Regime in Practice
 
-Machine gun sentences. Core signals only.
+Core signals only.
 
 Capital moves. Fast. Clean. Verified. Deals stack. Quiet. Controlled. Liquidity holds. Hard. Durable. NAV rises. Steady. Engineered. Institutional LPs respond. Regulators align. Sovereign-grade partners appear. Energy mandates accelerate. MiFID corridors unlock. The bank stays sovereign. The Fund stays liquid. The GP stays unshakeable. This is not theory. This is architecture. This is execution.
 

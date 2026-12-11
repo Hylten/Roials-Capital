@@ -46,7 +46,7 @@ const globalPartners: TeamMember[] = [
   {
     name: 'Aiswarya Madhav',
     role: 'Head of Quantitative Analytics',
-    bio: 'Head of Quantitative Analytics. Ex-BNP Paribas. Leads financial modeling and enforces institutional-grade reporting standards and risk protocols across all execution mandates.'
+    bio: 'Ex-BNP Paribas. Leads financial modeling and enforces institutional-grade reporting standards and risk protocols across all execution mandates.'
   },
   {
     name: 'Frank J. Braider III',

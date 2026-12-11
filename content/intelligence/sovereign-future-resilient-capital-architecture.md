@@ -24,7 +24,7 @@ This briefing sets the strategic architecture for sovereign-grade capital raisin
 Capital moves. But sovereign capital anchors. The distinction is structural, not rhetorical. Mobile capital behaves tactically: opportunistic, cyclical, herding. Anchored capital behaves strategically: patient, asymmetric, quietly compounding.
 
 
-Institutional capital must do the same. Intergenerational design. Multi-cycle thinking. A portfolio fortified against regime shifts, credit contractions, and jurisdictional tightening. The next decade belongs to asset hardeners, not asset hunters. The difference defines Fund-III. Machine gun line. No noise. Build forward. The future sovereign architecture rests on five immovable pillars:
+Institutional capital must do the same. Intergenerational design. Multi-cycle thinking. A portfolio fortified against regime shifts, credit contractions, and jurisdictional tightening. The next decade belongs to asset hardeners, not asset hunters. The difference defines Fund-III. No noise. Build forward. The future sovereign architecture rests on five immovable pillars:
 
 - Institutional depth over velocity.
 - Cross‑border arbitrage over domestic saturation.
@@ -42,7 +42,7 @@ In volatile cycles, dependents collapse. Only independent systems compound. The 
 
 LP capital must be sourced across uncorrelated zones: U.S. private credit pools, Nordics institutional pensions, Gulf sovereigns, and selective EU MiFID II acquisition corridors.
 
-Jurisdictional span creates jurisdictional immunity. No single capital source dominates. No single exposure dictates. The system remains anti-fragile. Fund-III must become the anchor for LPs seeking post-dollar volatility hedging, tangible yield backed by real assets, and energy-linked cashflow protections. Asset hardening is the new covenant. Yield realism is the new credibility. Machine gun line. Hard truths only. Resilience is built, not declared. SECTION 2: CAPITAL RAISING ARCHITECTURE FOR Fund-III (80% FOCUS) Fund-III capitalization must be engineered with asymmetric tranche design :
+Jurisdictional span creates jurisdictional immunity. No single capital source dominates. No single exposure dictates. The system remains anti-fragile. Fund-III must become the anchor for LPs seeking post-dollar volatility hedging, tangible yield backed by real assets, and energy-linked cashflow protections. Asset hardening is the new covenant. Yield realism is the new credibility. Hard truths only. Resilience is built, not declared. SECTION 2: CAPITAL RAISING ARCHITECTURE FOR Fund-III (80% FOCUS) Fund-III capitalization must be engineered with asymmetric tranche design :
 
 - Institutional LP tranche: long-duration, low-intervention, indemnified yield.
 - GP co-invest tranche: sharpened governance, accelerated approvals.
@@ -63,7 +63,7 @@ Each lane reinforces the capital narrative: proven cashflows, hard-asset bases, 
 - Add U.S. private credit allocators second (yield-seeking, thesis-driven).
 - Conclude with Gulf sovereign blocs (energy-aligned, long-duration).
 
-Anchor sequencing matters. Early stability enables late-stage scale. The sovereign future is built stepwise, not scattershot. Machine gun. Build tight. Move forward.
+Anchor sequencing matters. Early stability enables late-stage scale. The sovereign future is built stepwise, not scattershot. Build tight. Move forward.
 
 SECTION 3: ASSET-BASED Strategic Collateralization (10% FOCUS) Liquidity is no longer a downstream consequence of asset strength. Liquidity is engineered upstream.
 

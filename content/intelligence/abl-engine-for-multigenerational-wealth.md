@@ -37,7 +37,7 @@ LP communication, GP signaling, underwriting structure, and capital cycle discip
 Fund‑III must show capacity to move first, not fastest; early, not recklessly; decisively, not loudly.
 Principal voice. Zero noise. Zero drift. Tight cycles. Hard signals.
 
-Fast execution. Machine gun sentences. Precision. No fillers. This briefing must operate as a sovereign declaration. Asset‑based Capital Structuring is not an optional capability. It is the structural engine for multi‑generational wealth. Families that fail to build liquidity architecture lose their compounding power within one generation. Institutions that fail to embed Asset-Based Lending into their fund infrastructure lose competitiveness within one cycle. Fund‑III cannot tolerate such failure. The architecture mandates durability. The market demands velocity.
+Fast execution. Precision. No fillers. This briefing must operate as a sovereign declaration. Asset‑based Capital Structuring is not an optional capability. It is the structural engine for multi‑generational wealth. Families that fail to build liquidity architecture lose their compounding power within one generation. Institutions that fail to embed Asset-Based Lending into their fund infrastructure lose competitiveness within one cycle. Fund‑III cannot tolerate such failure. The architecture mandates durability. The market demands velocity.
 
 ## The Mandate
 

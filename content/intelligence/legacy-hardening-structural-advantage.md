@@ -34,7 +34,7 @@ Legacy hardening in the energy domain is not a macro thesis. It is a set of TECH
 - Amortization schedules linked to operational benchmarks rather than calendar schedules.
 - Cash sweep mechanisms that accelerate principal reduction during high differential spreads.
 
-This is not opportunistic lending. It is balance sheet engineering applied to real assets with known physics. For allocators positioned for Fund-III style buyouts or add ons, this creates a pipeline of targets with undervalued barrels, underleveraged balance sheets, and stable long horizon production. Outside the energy vertical, the same logic applies to private M and A environments. Legacy hardening in a buyout context aligns with yield on cost discipline, replacement cost evaluations, and capital stack recalibration. Allocators are prioritizing structures where equity is insulated by senior secured positions and operational cash flows are stabilized through efficiency programs rather than expansion capex.
+This is not opportunistic lending. It is balance sheet engineering applied to real assets with known physics. For allocators positioned for Fund-III style buyouts or add ons, this creates a pipeline of targets with undervalued barrels, underleveraged balance sheets, and stable long horizon production. Outside the energy vertical, the same logic applies to private M&A environments. Legacy hardening in a buyout context aligns with yield on cost discipline, replacement cost evaluations, and capital stack recalibration. Allocators are prioritizing structures where equity is insulated by senior secured positions and operational cash flows are stabilized through efficiency programs rather than expansion capex.
 
 ## The Partnership Model
 

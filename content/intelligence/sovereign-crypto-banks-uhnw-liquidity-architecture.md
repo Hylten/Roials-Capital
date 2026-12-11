@@ -77,7 +77,7 @@ The firm matches counterparties based on institutional archetype. Nordic industr
 
 3. Operational Intelligence The firm provides technical clarity on collateral engineering, loan to value optimization, cross collateralization, custody routing, and settlement architecture.
 
-These components ensure that the counterparty enters a sovereign crypto banking relationship with full structural understanding. If the transaction intersects with energy, Roials Capital incorporates energy operations as the institutional grade operating partner. energy operations provides the field intelligence, reserve validation, and operational coherence needed for institutional decision making. If the transaction relates to private credit, M and A, or European capital structuring, Roials Capital handles the alignment directly.
+These components ensure that the counterparty enters a sovereign crypto banking relationship with full structural understanding. If the transaction intersects with energy, Roials Capital incorporates energy operations as the institutional grade operating partner. energy operations provides the field intelligence, reserve validation, and operational coherence needed for institutional decision making. If the transaction relates to private credit, M&A, or European capital structuring, Roials Capital handles the alignment directly.
 
 ## The Stewardship Filter
 

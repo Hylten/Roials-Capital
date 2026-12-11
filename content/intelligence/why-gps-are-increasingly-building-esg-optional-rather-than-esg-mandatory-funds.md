@@ -100,41 +100,6 @@ Reason: It avoids disqualifying assets where transformation is still viable unde
 - Is the value driver.
 ---
 
-## If you want a full publish‑ready article I can create:
-
-- A long‑form research note,
-- A partner memo, or
-- An institutional LP brief.
-
-Just tell me:
-
-1. Desired **tone
-
-
-- (neutral, institutional, investment‑bank style, etc.)
-
-2. Desired **length
-
-
-- (
-
-600 words, 1200 words, 2000 words).
-
-3. Whether you want references to Fund-III, private credit, energy mandates, or **MiFID II acquisitions
-
-
-- emphasized.
-
-- -
-- If your aim is a confidential capital audit, tell me what you want assessed:
-- Your current fund structure,
-- LP pipeline,
-- GP positioning,
-- Deal pipeline readiness,
-- Or capital‑raising strategy.
-
-I can draft the audit immediately.
-
 ## Summary
 
 ESG-mandated funds face higher costs due to LP fragmentation and regulatory uncertainty, constraining deal flow and strategic flexibility. Structured reporting in ESG-optional frameworks aligns transparency with fiduciary duty, optimizing capital allocation and value creation in heavily regulated sectors. This approach enhances operational efficiency without compromising compliance.

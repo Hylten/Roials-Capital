@@ -64,7 +64,7 @@ Institutional LPs demand evidence. GP stewardship is the evidence. Fund-III prov
 
 - Capital competition has intensified.
 
-The winners will not be those who shout loudest. The winners will be those who construct the most resilient frameworks. Sovereign stewardship redefines the role of private capital: to own, to protect, and to accelerate real assets in an unstable macro regime. Energy is no longer a sector. It is an axis of stability. Credit is no longer a supplement. It is a counter-cyclical weapon. Buyouts are no longer a financial tool. They are an institutional governance mechanism. Institutions must position before the next supply shock. Before the next regulatory pivot. Before the next liquidity retreat. Fund-III provides forward governance and backward defense. Capital is no longer deployed. Capital is installed. Machine gun doctrine. Identify. Acquire. Fortify.
+The winners will not be those who shout loudest. The winners will be those who construct the most resilient frameworks. Sovereign stewardship redefines the role of private capital: to own, to protect, and to accelerate real assets in an unstable macro regime. Energy is no longer a sector. It is an axis of stability. Credit is no longer a supplement. It is a counter-cyclical weapon. Buyouts are no longer a financial tool. They are an institutional governance mechanism. Institutions must position before the next supply shock. Before the next regulatory pivot. Before the next liquidity retreat. Fund-III provides forward governance and backward defense. Capital is no longer deployed. Capital is installed. Identify. Acquire. Fortify.
 
 - Sovereign stewardship demands a new principle: asset hardening.
 
@@ -72,7 +72,7 @@ The world is fragmenting. Supply chains crack. Monetary regimes shift. Cross-bor
 
 - Fund-III is architected for a world where the most valuable asset is not capital itself, but capital with governance.
 
-Stewardship with authority. Ownership with clarity. Institutional LPs require frameworks that produce predictability in unpredictable environments. Fund-III offers that framework through buyout logic, add-on discipline, Asset-Based Lending structuring, and special-mandate execution in energy and regulated-financial acquisitions. Machine gun clarity. Hold line. Advance position. Enforce discipline. The next decade will reward the institutions that understand the new hierarchy: sovereign alignment first, jurisdictional advantage second, capital structuring third.
+Stewardship with authority. Ownership with clarity. Institutional LPs require frameworks that produce predictability in unpredictable environments. Fund-III offers that framework through buyout logic, add-on discipline, Asset-Based Lending structuring, and special-mandate execution in energy and regulated-financial acquisitions. Hold line. Advance position. Enforce discipline. The next decade will reward the institutions that understand the new hierarchy: sovereign alignment first, jurisdictional advantage second, capital structuring third.
 
 Fund-III stands at this intersection.
 

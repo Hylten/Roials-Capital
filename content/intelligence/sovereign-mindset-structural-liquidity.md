@@ -18,7 +18,7 @@ The sovereign mindset begins with a simple recognition. Control is liquidity. Li
 
 Time is inheritance.
 
-Institutional scale simply formalizes that logic across jurisdictions, balance sheet architectures, and capital queues. The generational asset is not the enterprise. It is the structural liquidity position that governs it. The Fund-III horizon demands this posture. Not opportunistic. Not thematic. Structural. Systemic. Repeatable. Institutional LP capital is cycling into its next formation phase, and the allocators who understand structural liquidity as a generational asset will govern the next decade of buyout authority. Capital raising is not a transaction. It is an extraction of conviction. Machine gun syntax. Hard lines. Clear deltas. No drift. The sovereign mindset rejects retail volatility. It rejects political noise. It rejects operational entropy. Instead, it constructs liquidity moats through engineered asymmetry. This is how families become institutions. This is how institutions become sovereign. And this is how Fund-III must be positioned. Structural liquidity is not a pool. It is a system. Three levers define it:
+Institutional scale simply formalizes that logic across jurisdictions, balance sheet architectures, and capital queues. The generational asset is not the enterprise. It is the structural liquidity position that governs it. The Fund-III horizon demands this posture. Not opportunistic. Not thematic. Structural. Systemic. Repeatable. Institutional LP capital is cycling into its next formation phase, and the allocators who understand structural liquidity as a generational asset will govern the next decade of buyout authority. Capital raising is not a transaction. It is an extraction of conviction. Hard lines. Clear deltas. No drift. The sovereign mindset rejects retail volatility. It rejects political noise. It rejects operational entropy. Instead, it constructs liquidity moats through engineered asymmetry. This is how families become institutions. This is how institutions become sovereign. And this is how Fund-III must be positioned. Structural liquidity is not a pool. It is a system. Three levers define it:
 
 - Intertemporal capital positioning.
 - Jurisdictional arbitrage.
@@ -40,7 +40,7 @@ Not The Mandate. Liquidity is the weapon that outlives the market.
 
 Liquidity becomes inheritance. Liquidity becomes sovereignty. Families with liquidity survive cycles. Institutions with liquidity define cycles. A sovereign allocator understands that the capital stack is a dynastic document. Every covenant is a law. Every jurisdiction is a shield. Every facility is a corridor. Every add-on is an absorption strategy. The Sovereign Mindset is not psychological.
 
-It is architectural. Machine gun fragments. Hard syntax.
+It is architectural. Hard syntax.
 
 Sovereigns think in layers. Layers shape structure. Structure shapes liquidity. Liquidity shapes power. Power shapes time. Time is the only true asset. Fund-III must therefore present not as a fund but as a temporal extension mechanism for institutional allocators. It must be the vector through which LPs extend their balance-sheet sovereignty into acquisition cycles, credit cycles, and jurisdictional cycles. The sovereign LP is not buying exposure. They are buying time. Generational wealth is not wealth.
 

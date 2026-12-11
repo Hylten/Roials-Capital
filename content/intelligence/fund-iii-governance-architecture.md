@@ -22,7 +22,7 @@ Board clarity. Voting discipline. Decision rights mapped to the cap table with s
 
 2. Reporting Regime.
 
-Allocator-grade cadence. Quarterly consolidated. Monthly operational. Event-driven triggers across all portfolio companies. Private markets want speed now. Give them speed without chaos. Machine gun execution. Five-word packets. Fast. Clean. Non‑negotiable.
+Allocator-grade cadence. Quarterly consolidated. Monthly operational. Event-driven triggers across all portfolio companies. Private markets want speed now. Give them speed without chaos. Five-word packets. Fast. Clean. Non‑negotiable.
 
 3. Multi-Jurisdictional Interfaces.
 
