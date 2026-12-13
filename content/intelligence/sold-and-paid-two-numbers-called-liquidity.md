@@ -23,7 +23,16 @@ The market figures need care, because the two I have are easy to misuse. Bain pu
 A DPI bridge takes where DPI is today and adds the cash each remaining asset is expected to return, then divides by paid-in capital.
 
 
-Paid-in capital: $1.6bn. Already distributed: $400m, so current DPI is 0.25. Asset A (industrial): $300m to $350m. Asset C (services): $250m to $300m. Distributions with A and C realised: $950m to $1.05bn. DPI: 0.59 to 0.66. Asset B (software): excluded.
+| Item | Amount |
+|---|---|
+| Paid-in capital | $1.6bn |
+| Already distributed | $400m |
+| Current DPI | 0.25 |
+| Asset A (industrial) | $300m to $350m |
+| Asset C (services) | $250m to $300m |
+| Distributions with A and C | $950m to $1.05bn |
+| DPI | 0.59 to 0.66 |
+| Asset B (software) | Excluded |
 
 
 Excluding B contributes nothing to the numerator, while its cost stays in the denominator. That makes 0.59 to 0.66 a floor with conditions attached rather than a forecast.
