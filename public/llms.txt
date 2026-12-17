@@ -1,0 +1,21 @@
+# Roials Capital
+
+> Proprietary off-market deal origination for private equity buyouts and add-ons worldwide, combining systematic target sourcing, owner outreach, owner negotiations and senior M&A judgement.
+
+Roials Capital is founded and led by Jonas Hyltén, Founder & Managing Partner. The firm works with private equity principals and institutional counterparties on proprietary acquisition sourcing: identifying founder-owned businesses and add-on targets that fit a buyer's acquisition profile, opening owner conversations, and supporting negotiations.
+
+## Key pages
+
+- [Home](https://roialscapital.com/): Off-market deal origination overview.
+- [Thesis](https://roialscapital.com/thesis): The firm's origination thesis.
+- [Board & Partners](https://roialscapital.com/board-partners): Leadership, board and global partners.
+- [Firm & Team Directory](https://roialscapital.com/firm.txt): Plain-text directory of the boardroom and global partners, with roles and bios.
+
+## Contact
+
+- Email: jonas@roials.co
+- Website: https://roialscapital.com/
+
+## Optional
+
+- [Sitemap](https://roialscapital.com/sitemap.xml): Full list of indexable pages.
