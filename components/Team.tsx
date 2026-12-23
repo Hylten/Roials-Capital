@@ -39,11 +39,6 @@ const leadershipMembers: TeamMember[] = [
 
 const globalPartners: TeamMember[] = [
   {
-    name: 'Dr. Vincent deFilippo',
-    role: 'Senior Strategic Advisor',
-    bio: 'Principal at Vienna Capital Partners with 30+ years’ experience raising billions in equity and real estate across Asia, Europe, and the US. Ex-CEO of deFilippo Capitale (APAC), led landmark $6B Amaya exit. Expert in equity lending, energy PE, and global capital markets.'
-  },
-  {
     name: 'Aiswarya Madhav',
     role: 'Head of Quantitative Analytics',
     bio: 'Ex-BNP Paribas. Leads financial modeling and enforces institutional-grade reporting standards and risk protocols across all execution mandates.'
