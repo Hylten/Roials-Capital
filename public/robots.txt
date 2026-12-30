@@ -28,3 +28,13 @@ User-agent: Applebot
 Allow: /
 
 Sitemap: https://roialscapital.com/sitemap.xml
+
+# AI search crawlers (Perplexity/Meta AEO)
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
